@@ -31,11 +31,7 @@ Saat ini saya banyak bekerja dengan **React, Node.js, Flutter, Python, dan Fireb
 ## Keahlian
 
 <div align="center">
-  <a href="https://codetrainer.pepinelli.dev"><img src="https://codetrainer.pepinelli.dev/api/card/rikihardiantoTI?role=Informatics%20Student&skills=js,react,node,python,flutter,dart,java,firebase&hide-badges&color=38BDF8&pixelate=48&shine&float&shadow&auto-flip=12" alt="Riki Hardianto pixel trainer card" width="560" /></a>
-</div>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,python,flutter,dart,java,html,css,firebase,git,github,vscode,godot&theme=dark&perline=8" alt="Tech stack" />
+  <img src="https://anya-github-stats.vercel.app/api/profile?username=rikihardiantoTI&theme=ocean_dark" alt="Profil dan tech stack Riki Hardianto" width="760" />
 </div>
 
 - **Web:** JavaScript, React, Vite, Node.js, Express, MongoDB, HTML, CSS
@@ -54,20 +50,16 @@ Saat ini saya banyak bekerja dengan **React, Node.js, Flutter, Python, dan Fireb
 ## Statistik GitHub
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rikihardiantoTI/rikihardiantoTI/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rikihardiantoTI/rikihardiantoTI/output/github-snake.svg" />
-    <img alt="Animasi ular memakan kotak kontribusi GitHub" src="https://raw.githubusercontent.com/rikihardiantoTI/rikihardiantoTI/output/github-snake-dark.svg" />
-  </picture>
+  <img src="https://anya-github-stats.vercel.app/api/contribution-act?username=rikihardiantoTI&theme=ocean_dark" alt="Aktivitas kontribusi GitHub" width="760" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rikihardiantoTI&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rikihardiantoTI&theme=tokyonight" alt="Top languages" />
+  <img src="https://anya-github-stats.vercel.app/api/stats?username=rikihardiantoTI&theme=ocean_dark&show_icons=true&compact=true" alt="GitHub stats" height="420" />
+  <img src="https://anya-github-stats.vercel.app/api/langstack?username=rikihardiantoTI&theme=ocean_dark" alt="Bahasa pemrograman" height="420" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=rikihardiantoTI&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://anya-github-stats.vercel.app/api/streak?username=rikihardiantoTI&theme=ocean_dark" alt="GitHub streak" width="760" />
 </div>
 
 ---
