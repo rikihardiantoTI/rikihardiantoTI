@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0B1026,55:123B7A,100:00B4D8&text=Riki%20Hardianto&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Informatics%20Student%20%7C%20Web%20%2F%20Mobile%20%2F%20AI%20%2F%20Game%20Developer&descAlignY=58&descSize=16" alt="Riki Hardianto" />
+<img src="assets/banner-makoto.gif" alt="Riki Hardianto — Makoto pixel art duduk mendengarkan lagu di bawah turbin angin" width="100%" />
 
 <p>
   <a href="https://web-potofolio-phi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-00B4D8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
