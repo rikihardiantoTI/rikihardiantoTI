@@ -50,8 +50,8 @@ Saat ini saya banyak bekerja dengan **React, Node.js, Flutter, Python, dan Fireb
 ## Statistik GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rikihardiantoTI&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rikihardiantoTI&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rikihardiantoTI&theme=tokyonight" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rikihardiantoTI&theme=tokyonight" alt="Top languages" />
 </div>
 
 ---
